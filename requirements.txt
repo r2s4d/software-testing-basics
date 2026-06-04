@@ -1,0 +1,11 @@
+# Selenium и WebDriver
+selenium==4.18.1
+webdriver-manager==4.0.1
+
+# Pytest и плагины
+pytest==8.0.0
+pytest-html==4.1.1
+pytest-xdist==3.5.0
+
+# Дополнительные библиотеки
+requests==2.31.0

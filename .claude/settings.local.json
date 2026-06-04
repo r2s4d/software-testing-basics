@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pytest:*)",
+      "Read(//Users/egor/.wdm/drivers/chromedriver/mac64/138.0.7204.183/chromedriver-mac-x64/**)",
+      "WebFetch(domain:smartranking.ru)",
+      "WebFetch(domain:dev.smartranking.ru)",
+      "Bash(open:*)",
+      "Bash(python3:*)",
+      "Bash(python debug_navigation.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
